@@ -1,0 +1,11 @@
+Project Explanation
+
+This application manages a list of items.
+
+The program can add items to the list.
+The program can show the items in the list.
+The program can remove items from the list.
+
+It uses error handling to keep running if the user makes a mistake.
+### Terminal Output
+![Program Screenshot](output.png)
